@@ -1,0 +1,154 @@
+{
+  "n": 384,
+  "scores": {
+    "base": 361,
+    "teacher": 370,
+    "distilled": 366,
+    "official": 305
+  },
+  "costs": {
+    "base": {
+      "completions": 384,
+      "input_tokens": 39771,
+      "output_tokens": 77631
+    },
+    "teacher": {
+      "completions": 936,
+      "input_tokens": 112272,
+      "output_tokens": 208684
+    },
+    "distilled": {
+      "completions": 384,
+      "input_tokens": 39771,
+      "output_tokens": 77979
+    },
+    "official": {
+      "completions": 384,
+      "input_tokens": 39771,
+      "output_tokens": 34824
+    }
+  },
+  "paired": {
+    "base_to_teacher": {
+      "n": 384,
+      "kept_correct": 361,
+      "broke": 0,
+      "repaired": 9,
+      "kept_wrong": 14,
+      "delta_pp": 2.34375,
+      "lower_pp": 0.7338439147832921,
+      "upper_pp": 4.353151336344648,
+      "repair_rate": 0.391304347826087,
+      "repair_ci": [
+        0.2215762279247795,
+        0.5921447760861829
+      ],
+      "damage_rate": 0.0,
+      "damage_ci": [
+        0,
+        0.010529118135617521
+      ]
+    },
+    "base_to_distilled": {
+      "n": 384,
+      "kept_correct": 357,
+      "broke": 4,
+      "repaired": 9,
+      "kept_wrong": 14,
+      "delta_pp": 1.3020833333333335,
+      "lower_pp": -0.7056208559703286,
+      "upper_pp": 3.474273248754759,
+      "repair_rate": 0.391304347826087,
+      "repair_ci": [
+        0.2215762279247795,
+        0.5921447760861829
+      ],
+      "damage_rate": 0.0110803324099723,
+      "damage_ci": [
+        0.004317128373881455,
+        0.028139322323827647
+      ]
+    },
+    "base_to_official": {
+      "n": 384,
+      "kept_correct": 298,
+      "broke": 63,
+      "repaired": 7,
+      "kept_wrong": 16,
+      "delta_pp": -14.583333333333334,
+      "lower_pp": -18.778441550779426,
+      "upper_pp": -10.602617290044078,
+      "repair_rate": 0.30434782608695654,
+      "repair_ci": [
+        0.15604024453214027,
+        0.508657562687592
+      ],
+      "damage_rate": 0.1745152354570637,
+      "damage_ci": [
+        0.13884542261508015,
+        0.21703918337347972
+      ]
+    },
+    "official_to_distilled": {
+      "n": 384,
+      "kept_correct": 300,
+      "broke": 5,
+      "repaired": 66,
+      "kept_wrong": 13,
+      "delta_pp": 15.885416666666666,
+      "lower_pp": 11.942650342329731,
+      "upper_pp": 20.087280202473234,
+      "repair_rate": 0.8354430379746836,
+      "repair_ci": [
+        0.738543347728053,
+        0.9012329279977964
+      ],
+      "damage_rate": 0.01639344262295082,
+      "damage_ci": [
+        0.007022104524481206,
+        0.03779525540364341
+      ]
+    },
+    "teacher_to_distilled": {
+      "n": 384,
+      "kept_correct": 362,
+      "broke": 8,
+      "repaired": 4,
+      "kept_wrong": 10,
+      "delta_pp": -1.0416666666666665,
+      "lower_pp": -3.1575841150558155,
+      "upper_pp": 0.9209723317872903,
+      "repair_rate": 0.2857142857142857,
+      "repair_ci": [
+        0.11721378644576921,
+        0.5464908432989318
+      ],
+      "damage_rate": 0.021621621621621623,
+      "damage_ci": [
+        0.01099584649141311,
+        0.04207868109920038
+      ]
+    },
+    "teacher_to_official": {
+      "n": 384,
+      "kept_correct": 303,
+      "broke": 67,
+      "repaired": 2,
+      "kept_wrong": 12,
+      "delta_pp": -16.927083333333336,
+      "lower_pp": -21.061877011436998,
+      "upper_pp": -13.13358297363749,
+      "repair_rate": 0.14285714285714285,
+      "repair_ci": [
+        0.04009392127146494,
+        0.3994137949697035
+      ],
+      "damage_rate": 0.1810810810810811,
+      "damage_ci": [
+        0.14518521490106812,
+        0.22353113682600756
+      ]
+    }
+  },
+  "exceptions": 14
+}

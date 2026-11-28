@@ -1,0 +1,154 @@
+{
+  "n": 1000,
+  "scores": {
+    "base": 915,
+    "teacher": 946,
+    "distilled": 921,
+    "official": 806
+  },
+  "costs": {
+    "base": {
+      "completions": 1000,
+      "input_tokens": 86413,
+      "output_tokens": 114989
+    },
+    "teacher": {
+      "completions": 2471,
+      "input_tokens": 252724,
+      "output_tokens": 358166
+    },
+    "distilled": {
+      "completions": 1000,
+      "input_tokens": 86413,
+      "output_tokens": 124027
+    },
+    "official": {
+      "completions": 1000,
+      "input_tokens": 86413,
+      "output_tokens": 47185
+    }
+  },
+  "paired": {
+    "base_to_teacher": {
+      "n": 1000,
+      "kept_correct": 914,
+      "broke": 1,
+      "repaired": 32,
+      "kept_wrong": 53,
+      "delta_pp": 3.1,
+      "lower_pp": 2.0079962754193215,
+      "upper_pp": 4.345113641037178,
+      "repair_rate": 0.3764705882352941,
+      "repair_ci": [
+        0.2809229508338965,
+        0.4827009216378103
+      ],
+      "damage_rate": 0.001092896174863388,
+      "damage_ci": [
+        0.00019294906860836377,
+        0.0061644684865283655
+      ]
+    },
+    "base_to_distilled": {
+      "n": 1000,
+      "kept_correct": 888,
+      "broke": 27,
+      "repaired": 33,
+      "kept_wrong": 52,
+      "delta_pp": 0.6,
+      "lower_pp": -0.9523534021390707,
+      "upper_pp": 2.1686697064538416,
+      "repair_rate": 0.38823529411764707,
+      "repair_ci": [
+        0.2916129969468942,
+        0.4945228876703644
+      ],
+      "damage_rate": 0.029508196721311476,
+      "damage_ci": [
+        0.020357855527420976,
+        0.04259256781866087
+      ]
+    },
+    "base_to_official": {
+      "n": 1000,
+      "kept_correct": 778,
+      "broke": 137,
+      "repaired": 28,
+      "kept_wrong": 57,
+      "delta_pp": -10.9,
+      "lower_pp": -13.376069933048843,
+      "upper_pp": -8.48869656533946,
+      "repair_rate": 0.32941176470588235,
+      "repair_ci": [
+        0.23877773614216138,
+        0.4347980877473385
+      ],
+      "damage_rate": 0.14972677595628414,
+      "damage_ci": [
+        0.12807426680828532,
+        0.17430810411487196
+      ]
+    },
+    "official_to_distilled": {
+      "n": 1000,
+      "kept_correct": 782,
+      "broke": 24,
+      "repaired": 139,
+      "kept_wrong": 55,
+      "delta_pp": 11.5,
+      "lower_pp": 9.119539131931583,
+      "upper_pp": 13.954505650424863,
+      "repair_rate": 0.7164948453608248,
+      "repair_ci": [
+        0.6493482383929975,
+        0.7752341545023668
+      ],
+      "damage_rate": 0.02977667493796526,
+      "damage_ci": [
+        0.020090200151585705,
+        0.04392413037699282
+      ]
+    },
+    "teacher_to_distilled": {
+      "n": 1000,
+      "kept_correct": 911,
+      "broke": 35,
+      "repaired": 10,
+      "kept_wrong": 44,
+      "delta_pp": -2.5,
+      "lower_pp": -3.907525451427566,
+      "upper_pp": -1.1923066338759458,
+      "repair_rate": 0.18518518518518517,
+      "repair_ci": [
+        0.10382685542089137,
+        0.30835947782152484
+      ],
+      "damage_rate": 0.03699788583509514,
+      "damage_ci": [
+        0.026721278674879376,
+        0.051019546528070114
+      ]
+    },
+    "teacher_to_official": {
+      "n": 1000,
+      "kept_correct": 794,
+      "broke": 152,
+      "repaired": 12,
+      "kept_wrong": 42,
+      "delta_pp": -14.000000000000002,
+      "lower_pp": -16.43140029409048,
+      "upper_pp": -11.68161831775391,
+      "repair_rate": 0.2222222222222222,
+      "repair_ci": [
+        0.13195416567633128,
+        0.34938671659638887
+      ],
+      "damage_rate": 0.160676532769556,
+      "damage_ci": [
+        0.13865446209270335,
+        0.18544326596699248
+      ]
+    }
+  },
+  "exceptions": 8
+}

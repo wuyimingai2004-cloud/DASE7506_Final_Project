@@ -1,0 +1,31 @@
+{
+  "dataset": "SVAMP",
+  "source_revision": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+  "source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+  "count": 1000,
+  "sha256": {
+    "manifest": "85747a3aafaa24185639477b917267bff5bd1a5405acfeb0545e8daad364af75",
+    "reference": "a3b341e55af2fc6f2a1411a08eb280624eb1af517a80b068fa361cfd532efdc2"
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "system": "You are a helpful assistant.",
+  "prompts": {
+    "B": "Solve the problem and show your calculation steps briefly. End with one line in the form “Final answer: <number>”.",
+    "C": "Review your previous solution against the question and check the calculations. Keep the answer if it is correct, or revise it if you find an error. Briefly explain your check. End with one line in the form “Final answer: <number>”.",
+    "R": "Solve the word problem from scratch. Define the requested quantity and its units. Use equations or work backwards to compute it. Check that the result satisfies the original quantities. Show only the essential arithmetic. Put the answer on a separate last line, using digits with no units or trailing punctuation:\nFinal answer: <number>",
+    "V": "Solve the following problem yourself. Track each quantity and its units. Check which quantity is being asked for, and verify your answer by substituting it back or doing the arithmetic in a second way. Keep your working brief. End with one line in the form “Final answer: <number>”."
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "n": 3,
+    "seed": "7510 + numerical row ID",
+    "max_tokens": 512
+  },
+  "primary": "Adaptive rule minus prior gated prose review; paired numerical exact match on all 1000 official IDs.",
+  "secondary": "Initial, ordinary review, three-sample vote and fixed five. Paired changes, logical completions and output tokens.",
+  "rule": "Stop on readable B=R. Otherwise vote over B,R and three B-prompt samples. A unique plurality of at least two wins; tie or no supported number returns B.",
+  "scoring": "Use the prior text reader and masked transcription of exceptions. Answers are graded numerically, separately from routing. No reference or equation is given to generation.",
+  "intervals": "Newcombe matched-pairs interval; also bootstrap exact normalized Body clusters with seed 7510 and 10000 draws.",
+  "stop": "One pass over the complete external set. No threshold or prompt changes after freezing."
+}

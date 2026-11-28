@@ -1,0 +1,15 @@
+{
+  "seed": 7508,
+  "manifest_sha256": "d552261ac49e9151e79a94b96c656e94df4325252586e0267b41ee5cc419bb16",
+  "prompts": {
+    "B": "Solve the problem and show your calculation steps briefly. End with one line in the form “Final answer: <number>”.",
+    "C": "Review your previous solution against the question and check the calculations. Keep the answer if it is correct, or revise it if you find an error. Briefly explain your check. End with one line in the form “Final answer: <number>”.",
+    "R": "Solve the word problem from scratch. Define the requested quantity and its units. Use equations or work backwards to compute it. Check that the result satisfies the original quantities. Show only the essential arithmetic. Put the answer on a separate last line, using digits with no units or trailing punctuation:\nFinal answer: <number>",
+    "V": "Solve the following problem yourself. Track each quantity and its units. Check which quantity is being asked for, and verify your answer by substituting it back or doing the arithmetic in a second way. Keep your working brief. End with one line in the form “Final answer: <number>”."
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "system": "You are a helpful assistant.",
+  "primary": "Numerical accuracy of consensus minus original B on all 200 fresh items.",
+  "stopping_rule": "One fixed confirmatory sample; report all strategies regardless of direction.",
+  "count": 200
+}

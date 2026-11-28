@@ -1,0 +1,31 @@
+{
+  "n": 96,
+  "totals": {
+    "fixed": {
+      "seconds": 31.966125952545553,
+      "output_tokens": 59341,
+      "completions": 480
+    },
+    "early": {
+      "seconds": 58.859680860769004,
+      "output_tokens": 42897,
+      "completions": 316
+    }
+  },
+  "same_selected_reply": 54,
+  "same_readable_value": 91,
+  "unreadable_pair": 1,
+  "identical_common_replies": 161,
+  "common_replies": 316,
+  "block_seconds_early_minus_fixed": [
+    4.601163916289806,
+    4.521056151017547,
+    3.7029975089244545,
+    3.8352178102359176,
+    3.952680866699666,
+    1.3439452671445906,
+    4.357468269299716,
+    0.579025118611753
+  ],
+  "median_block_difference": 3.8939493384677917
+}

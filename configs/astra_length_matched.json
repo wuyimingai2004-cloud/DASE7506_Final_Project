@@ -1,0 +1,31 @@
+{
+  "prompt": "Independently solve each English math problem. Teach a student how to obtain the requested quantity. Make quantities, units, intermediate results, and equations explicit. Return only a JSON object with a solutions array in input order. Each entry has id, work, notes, answer. Work is a complete standalone worked solution in natural paragraphs with every necessary step and conclusion. Notes is a list of exactly three distinct optional short standalone student-facing sentences: a units/quantity explanation, a verification, or an alternative check. Any selection of notes must make sense immediately after work. Do not change or qualify the answer in notes. Answer is a numeric string, with no unit, comma, or currency symbol. Use readable English and mathematical notation where helpful. No tools. Each item has a desired total token length including a short final answer line in Qwen's tokenizer. Aim for work with approximately 75–85 percent of its target token count; each optional note should contribute roughly 10–15 percent. Use no padding, restatement of the full question, or invented assumptions. Problems:\n",
+  "primary": 480,
+  "subset": 467,
+  "batch": 10,
+  "model": "gpt-6.2-astra",
+  "effort": "medium",
+  "attempts": "Initial pass from question and length only. One length-only revision for items farther than max(12 tokens, 15%) from target. No answer-accuracy-based regeneration or filtering.",
+  "selection": "Choose nearest length among complete eligible combinations of mandatory work and complete optional sentences. Ties prefer first pass and fewer optional sentences. No gold or R1 wording seen by teacher.",
+  "criterion": "Aggregate mean within 5% of R1, report individual discrepancies. No truncation, padding, or exclusion.",
+  "primary_outcome": "Paired exact match on 384 GSM8K at 512 generated tokens. Also report 1536 budget and all 1000 historical SVAMP questions at both budgets.",
+  "reference_lora": {
+    "rank": 16,
+    "alpha": 32,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "microbatch": 1,
+    "accumulation": 16,
+    "max_length": 3072,
+    "warmup_fraction": 0.1,
+    "seed": 7526,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "device": "single GPU",
+    "precision": "bfloat16"
+  },
+  "reference_protocol_sha256": "97dbeba87121101ce0046267abff8374d296a16775065165ba888df36ab6ee9e",
+  "controls": "All 480 train IDs regardless of each teacher's numerical correctness. The 467 subset was previously filtered on R1. The short teacher outputs were previously filtered on correctness in all 480."
+}

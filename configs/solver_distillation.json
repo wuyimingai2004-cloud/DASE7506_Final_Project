@@ -1,0 +1,55 @@
+{
+  "seed": 7526,
+  "train": 512,
+  "held": 384,
+  "held_source": "train",
+  "old_manifests": [
+    "data/manifests/pilot.jsonl",
+    "data/manifests/test.jsonl",
+    "experiments/adaptive_review/manifest.jsonl",
+    "experiments/blind_consensus/manifest.jsonl",
+    "experiments/divergence_review/manifests/fresh.jsonl",
+    "experiments/divergence_review/manifests/gsm_test.jsonl",
+    "experiments/divergence_review/manifests/svamp.jsonl",
+    "experiments/evidence_review/manifests/dev.jsonl",
+    "experiments/evidence_review/manifests/holdout.jsonl",
+    "experiments/evidence_review_dev_first/manifests/dev.jsonl",
+    "experiments/evidence_review_dev_first/manifests/holdout.jsonl",
+    "experiments/worksheet_development_first/manifests/dev.jsonl",
+    "experiments/worksheet_development_first/manifests/test.jsonl",
+    "experiments/worksheet_review/manifests/dev.jsonl",
+    "experiments/worksheet_review/manifests/test.jsonl"
+  ],
+  "system": "You are a helpful assistant.",
+  "prompts": {
+    "B": "Solve the problem and show your calculation steps briefly. End with one line in the form “Final answer: <number>”.",
+    "C": "Review your previous solution against the question and check the calculations. Keep the answer if it is correct, or revise it if you find an error. Briefly explain your check. End with one line in the form “Final answer: <number>”.",
+    "R": "Solve the word problem from scratch. Define the requested quantity and its units. Use equations or work backwards to compute it. Check that the result satisfies the original quantities. Show only the essential arithmetic. Put the answer on a separate last line, using digits with no units or trailing punctuation:\nFinal answer: <number>",
+    "V": "Solve the following problem yourself. Track each quantity and its units. Check which quantity is being asked for, and verify your answer by substituting it back or doing the arithmetic in a second way. Keep your working brief. End with one line in the form “Final answer: <number>”."
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "model": "models/Qwen2.5-3B-Instruct",
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "microbatch": 2,
+    "accumulation": 8,
+    "max_length": 1536,
+    "warmup_fraction": 0.1,
+    "seed": 7526,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "device": "single GPU",
+    "precision": "bfloat16"
+  },
+  "teacher": "B and independent R; if disagreement or unreadable, add three sampled B completions; historical plurality rule.",
+  "train_filter": "Teacher winner correct vs independent GSM8K label. Shortest complete correct consumed trace with visible working. Both arms use exactly same IDs.",
+  "format": "Official rationales remove inline calculator annotations and share the target final-answer format.",
+  "inference": "Greedy one pass, 512-token cap for both students and B. Teacher S uses temperature .7, top_p .95, n=3, seed 7526 + row index.",
+  "endpoint": "Paired single-pass numerical EM vs raw single-pass B on the entire fresh held split, plus official SFT and teacher. SVAMP historical secondary.",
+  "stopping": "One fixed LoRA configuration, no checkpoint selection. Report negative results. Ambiguous answers get blind final-number transcription."
+}

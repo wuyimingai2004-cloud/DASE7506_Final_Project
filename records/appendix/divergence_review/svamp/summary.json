@@ -1,0 +1,80 @@
+{
+  "n": 1000,
+  "scores": {
+    "baseline": 947,
+    "full": 940,
+    "close": 946
+  },
+  "paired": {
+    "full": {
+      "n": 1000,
+      "kept_correct": 935,
+      "broke": 12,
+      "repaired": 5,
+      "kept_wrong": 48,
+      "delta_pp": -0.7000000000000001,
+      "lower_pp": -1.623021392410837,
+      "upper_pp": 0.16723638501665453,
+      "repair_rate": 0.09433962264150944,
+      "repair_ci": [
+        0.040972641497250495,
+        0.2025372737629627
+      ],
+      "damage_rate": 0.012671594508975714,
+      "damage_ci": [
+        0.007263329111563142,
+        0.022017534235755788
+      ]
+    },
+    "close": {
+      "n": 1000,
+      "kept_correct": 943,
+      "broke": 4,
+      "repaired": 3,
+      "kept_wrong": 50,
+      "delta_pp": -0.1,
+      "lower_pp": -0.7563238618920607,
+      "upper_pp": 0.5442016554389786,
+      "repair_rate": 0.05660377358490566,
+      "repair_ci": [
+        0.019436661484935766,
+        0.15370208310180888
+      ],
+      "damage_rate": 0.004223864836325237,
+      "damage_ci": [
+        0.0016437675912669408,
+        0.010809895120685902
+      ]
+    }
+  },
+  "totals": {
+    "baseline": {
+      "calls": 2491,
+      "input_tokens": 255201,
+      "output_tokens": 361777,
+      "audit_calls": 0
+    },
+    "full": {
+      "calls": 2589,
+      "input_tokens": 318745,
+      "output_tokens": 374627,
+      "audit_calls": 98
+    },
+    "close": {
+      "calls": 2536,
+      "input_tokens": 285383,
+      "output_tokens": 367814,
+      "audit_calls": 45
+    }
+  },
+  "reasons": {
+    "endorsed": 23,
+    "switched": 21,
+    "unmatched_quote": 47,
+    "invalid_format": 1,
+    "unsure": 6
+  },
+  "switched_wrong_to_wrong": 4,
+  "opportunities": 15,
+  "format_checked": 0
+}

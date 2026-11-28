@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+.env
+.env.*
+/models/
+/experiments/
+/data/source/
+/data/manifests/
+/data/scoring/
+/config/
+/logs/
+/runs/
+/analysis/
+/figures/_tmp_fig1.*

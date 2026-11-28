@@ -1,0 +1,23 @@
+schedule,run,method,seconds,completions,output_tokens
+96 items,pass-0,old,16.50655504781753,198,28388
+96 items,pass-1,budget,40.479901366867125,141,20059
+96 items,pass-2,adaptive,21.592981739901006,237,34141
+96 items,pass-3,adaptive,21.810499066952616,237,34141
+96 items,pass-4,budget,40.8750828159973,144,20588
+96 items,pass-5,old,15.322447981219739,198,28388
+12 items,block-0,fixed,5.764322047121823,,
+12 items,block-0,early,10.36548596341163,,
+12 items,block-1,fixed,4.961139751132578,,
+12 items,block-1,early,9.482195902150124,,
+12 items,block-2,fixed,4.422825905028731,,
+12 items,block-2,early,8.125823413953185,,
+12 items,block-3,fixed,3.4737247489392757,,
+12 items,block-3,early,7.308942559175193,,
+12 items,block-4,fixed,3.8173113972879946,,
+12 items,block-4,early,7.76999226398766,,
+12 items,block-5,fixed,3.085491396021098,,
+12 items,block-5,early,4.4294366631656885,,
+12 items,block-6,fixed,3.9618052137084305,,
+12 items,block-6,early,8.319273483008146,,
+12 items,block-7,fixed,2.4795054933056235,,
+12 items,block-7,early,3.0585306119173765,,

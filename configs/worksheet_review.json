@@ -1,0 +1,22 @@
+{
+  "system": "You are a helpful assistant.",
+  "prompts": {
+    "B": "Solve the problem and show your calculation steps briefly. End with one line in the form “Final answer: <number>”.",
+    "C": "Review your previous solution against the question and check the calculations. Keep the answer if it is correct, or revise it if you find an error. Briefly explain your check. End with one line in the form “Final answer: <number>”.",
+    "R": "Solve the word problem from scratch. Define the requested quantity and its units. Use equations or work backwards to compute it. Check that the result satisfies the original quantities. Show only the essential arithmetic. Put the answer on a separate last line, using digits with no units or trailing punctuation:\nFinal answer: <number>",
+    "V": "Solve the following problem yourself. Track each quantity and its units. Check which quantity is being asked for, and verify your answer by substituting it back or doing the arithmetic in a second way. Keep your working brief. End with one line in the form “Final answer: <number>”.",
+    "E": "Solve this word problem by translating its quantity relationships into a small arithmetic worksheet. First write one short line 'Target: ...' naming the requested quantity and unit. For each needed relationship write a brief comment starting with #, then an assignment to a meaningful name. Work backwards if necessary. Make explicit any shares, comparison bases, rate denominators and units needed for this question. End with an assignment to answer. Use ordinary numbers without thousands separators, earlier variable names, parentheses, + - * / // % **, or ceil(x), floor(x), abs(x), min(x,y), max(x,y). Express 15 percent as 15/100. A calculator will execute the assignments. Do not print or hand-evaluate intermediate values.\n\nDefine every name before using it. For reverse problems, rearrange the relation on paper and assign the resulting arithmetic directly. Avoid loops and symbolic unknowns. Use round(x) only when nearest-integer rounding is requested (half away from zero). Your last assignment is the result that will be submitted. Name it answer.\n\nExample of the output format for a different problem:\nTarget: cost per notebook in dollars\n# A pack contains six notebooks and costs eighteen dollars.\nnotebooks = 6\npack_cost = 18\nanswer = pack_cost / notebooks"
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "manifests": {
+    "dev": "f1ec054c00b7b1b2f5a55d14b652360a7903bd6df4ad1b46c6e2ae681851c086",
+    "test": "b4856252c486d7db2e80b9e07fd1df3af6a9e69abfc1f61b8f32094e4bc56379"
+  },
+  "seed": 7509,
+  "primary": "Paired numerical accuracy of the equation-gated strategy versus the prose-gated strategy.",
+  "secondary": "Each strategy versus initial B; candidate correction and gate retention; costs. C is ordinary review.",
+  "reference": "Same model and blind V; V is shared when both gates request it. C receives the exact stored B.",
+  "voting": "Three samples of prompt B, temperature 0.7, top_p 0.95. A numerical majority wins; ties use sample one.",
+  "scoring": "Exact final numerical value. A failed worksheet is unavailable. Masked format exceptions in prose are resolved without reference answers. Strict scores for prose separately.",
+  "stopping": "48 new train items for development; once fixed, evaluate all remaining unique test questions once, irrespective of effect."
+}

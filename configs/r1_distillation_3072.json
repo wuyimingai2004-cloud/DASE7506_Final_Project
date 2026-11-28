@@ -1,0 +1,43 @@
+{
+  "revision": "6a5ae456f5bd7f739f6cf07b9f0f4add64d5d306",
+  "sha256": "17acfc2c7d1f844ca304b6e8466cd0e01598e593d23a6db08524902b49872daa",
+  "teacher": "DeepSeek-R1-671B, PaddlePaddle WINT4 English release",
+  "reference_pool": 480,
+  "match": "exact English question after stripping outer whitespace",
+  "counts": {
+    "exact_unique_match": 480,
+    "retained": 467,
+    "exceeds_full_context": 7,
+    "teacher_gold_mismatch": 6
+  },
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "arms": [
+    "final_only",
+    "with_reasoning"
+  ],
+  "budgets": [
+    512,
+    1536
+  ],
+  "train_context_limit": 3072,
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "microbatch": 1,
+    "accumulation": 16,
+    "max_length": 3072,
+    "warmup_fraction": 0.1,
+    "seed": 7526,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "device": "single GPU",
+    "precision": "bfloat16"
+  },
+  "rule": "Same questions and identical final explanation, differing only by full public <think> block. No truncation of targets. No gold fed to generation.",
+  "evaluation": "All 384 held GSM8K and 1000 historical SVAMP. Generate up to 1536 once; score the 512-token prefix separately with the same numerical reader. Open thinking block at budget limit counts as missing final.",
+  "selection": "Retain complete, gold-correct, unambiguously boxed English solutions whose full target and prompt fit 3072. Compare paired numeric exact match; no model selection."
+}

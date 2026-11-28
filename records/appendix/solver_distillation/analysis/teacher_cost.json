@@ -1,0 +1,14 @@
+{
+  "generation_seconds": 477.73163086828055,
+  "input_tokens": 150465,
+  "output_tokens": 283964,
+  "completions": 1249,
+  "by_key": {
+    "B": 512,
+    "R": 512,
+    "S1": 75,
+    "S2": 75,
+    "S3": 75
+  },
+  "base_load_seconds": 6.613074878230691
+}

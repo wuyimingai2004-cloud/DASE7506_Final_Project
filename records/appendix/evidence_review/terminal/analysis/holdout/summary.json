@@ -1,0 +1,182 @@
+{
+  "n": 200,
+  "scores": {
+    "strict": 171,
+    "numeric": 173
+  },
+  "paired": {
+    "strict B->T": {
+      "n": 200,
+      "kept_correct": 171,
+      "broke": 0,
+      "repaired": 0,
+      "kept_wrong": 29,
+      "delta_pp": 0.0,
+      "lower_pp": -1.6530453561740956,
+      "upper_pp": 1.653045356174098,
+      "repair_rate": 0.0,
+      "repair_ci": [
+        0,
+        0.11696979849974071
+      ],
+      "damage_rate": 0.0,
+      "damage_ci": [
+        0,
+        0.021971097968438196
+      ]
+    },
+    "strict C->T": {
+      "n": 200,
+      "kept_correct": 154,
+      "broke": 3,
+      "repaired": 17,
+      "kept_wrong": 26,
+      "delta_pp": 7.000000000000001,
+      "lower_pp": 2.619450486923078,
+      "upper_pp": 11.627799514252862,
+      "repair_rate": 0.3953488372093023,
+      "repair_ci": [
+        0.2636531475829744,
+        0.5442093693712609
+      ],
+      "damage_rate": 0.01910828025477707,
+      "damage_ci": [
+        0.00651947883433197,
+        0.05466784744865935
+      ]
+    },
+    "strict D->T": {
+      "n": 200,
+      "kept_correct": 171,
+      "broke": 0,
+      "repaired": 0,
+      "kept_wrong": 29,
+      "delta_pp": 0.0,
+      "lower_pp": -1.6530453561740956,
+      "upper_pp": 1.653045356174098,
+      "repair_rate": 0.0,
+      "repair_ci": [
+        0,
+        0.11696979849974071
+      ],
+      "damage_rate": 0.0,
+      "damage_ci": [
+        0,
+        0.021971097968438196
+      ]
+    },
+    "strict R->T": {
+      "n": 200,
+      "kept_correct": 133,
+      "broke": 6,
+      "repaired": 38,
+      "kept_wrong": 23,
+      "delta_pp": 16.0,
+      "lower_pp": 9.796824094232559,
+      "upper_pp": 22.232337724626685,
+      "repair_rate": 0.6229508196721312,
+      "repair_ci": [
+        0.49747857841819165,
+        0.7338548966888299
+      ],
+      "damage_rate": 0.04316546762589928,
+      "damage_ci": [
+        0.01993097153690398,
+        0.09097141598757219
+      ]
+    },
+    "numeric B->T": {
+      "n": 200,
+      "kept_correct": 173,
+      "broke": 0,
+      "repaired": 0,
+      "kept_wrong": 27,
+      "delta_pp": 0.0,
+      "lower_pp": -1.683698634415682,
+      "upper_pp": 1.683698634415682,
+      "repair_rate": 0.0,
+      "repair_ci": [
+        0,
+        0.12455502974186704
+      ],
+      "damage_rate": 0.0,
+      "damage_ci": [
+        0,
+        0.02172261440451651
+      ]
+    },
+    "numeric C->T": {
+      "n": 200,
+      "kept_correct": 168,
+      "broke": 3,
+      "repaired": 5,
+      "kept_wrong": 24,
+      "delta_pp": 1.0,
+      "lower_pp": -2.1614789157010295,
+      "upper_pp": 4.257081077015988,
+      "repair_rate": 0.1724137931034483,
+      "repair_ci": [
+        0.0759785725289123,
+        0.34548439890195237
+      ],
+      "damage_rate": 0.017543859649122806,
+      "damage_ci": [
+        0.005984136416366335,
+        0.05030376513212666
+      ]
+    },
+    "numeric D->T": {
+      "n": 200,
+      "kept_correct": 173,
+      "broke": 0,
+      "repaired": 0,
+      "kept_wrong": 27,
+      "delta_pp": 0.0,
+      "lower_pp": -1.683698634415682,
+      "upper_pp": 1.683698634415682,
+      "repair_rate": 0.0,
+      "repair_ci": [
+        0,
+        0.12455502974186704
+      ],
+      "damage_rate": 0.0,
+      "damage_ci": [
+        0,
+        0.02172261440451651
+      ]
+    },
+    "numeric R->T": {
+      "n": 200,
+      "kept_correct": 168,
+      "broke": 8,
+      "repaired": 5,
+      "kept_wrong": 19,
+      "delta_pp": -1.5,
+      "lower_pp": -5.445280011221971,
+      "upper_pp": 2.330390349037619,
+      "repair_rate": 0.20833333333333334,
+      "repair_ci": [
+        0.09244825352851854,
+        0.40470453253188654
+      ],
+      "damage_rate": 0.045454545454545456,
+      "damage_ci": [
+        0.02320977688004896,
+        0.08711772463603079
+      ]
+    }
+  },
+  "gate": {
+    "agreement": 172,
+    "judge_kept": 11,
+    "candidate_unparseable": 13,
+    "missing_evidence": 1,
+    "invalid_judgment": 3
+  },
+  "cost_per_item": {
+    "calls": 2.075,
+    "inputs": 285.485,
+    "outputs": 480.2,
+    "seconds": 0.8890095681417722
+  }
+}

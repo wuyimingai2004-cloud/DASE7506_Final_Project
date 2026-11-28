@@ -1,0 +1,185 @@
+{
+  "stage": "test",
+  "n": 200,
+  "raw_replies": 600,
+  "checked_parent_links": 200,
+  "format_queue": 19,
+  "format_reviewed": 19,
+  "format_only": {
+    "repaired": [],
+    "broke": [
+      "test-450",
+      "test-1074",
+      "test-1123",
+      "test-557",
+      "test-116",
+      "test-696",
+      "test-729",
+      "test-1065",
+      "test-252"
+    ]
+  },
+  "strategies": [
+    {
+      "condition": "A",
+      "n": 200,
+      "strict_correct": 35,
+      "relaxed_correct": 35,
+      "format_failures": 0,
+      "truncations": 0,
+      "mean_input": 100.58,
+      "mean_output": 7.615,
+      "amortized_seconds": 0.016372424974106244
+    },
+    {
+      "condition": "B",
+      "n": 200,
+      "strict_correct": 173,
+      "relaxed_correct": 174,
+      "format_failures": 4,
+      "truncations": 1,
+      "mean_input": 107.58,
+      "mean_output": 217.995,
+      "amortized_seconds": 0.4053493931656702
+    },
+    {
+      "condition": "C",
+      "n": 200,
+      "strict_correct": 164,
+      "relaxed_correct": 174,
+      "format_failures": 15,
+      "truncations": 1,
+      "mean_input": 384.585,
+      "mean_output": 206.82,
+      "amortized_seconds": 0.3960985346627418
+    },
+    {
+      "condition": "B+C",
+      "n": 200,
+      "strict_correct": 164,
+      "relaxed_correct": 174,
+      "format_failures": 15,
+      "truncations": 1,
+      "mean_input": 492.165,
+      "mean_output": 424.815,
+      "amortized_seconds": 0.8014479278284139
+    }
+  ],
+  "paired": [
+    {
+      "rule": "strict",
+      "comparison": "A->B",
+      "group": "all",
+      "n": 200,
+      "kept_correct": 31,
+      "broke": 4,
+      "repaired": 142,
+      "kept_wrong": 23,
+      "delta_pp": 69.0,
+      "lower_pp": 61.042904011011586,
+      "upper_pp": 75.13426721998114,
+      "repair_rate": 0.8606060606060606,
+      "repair_ci": [
+        0.7995177463749638,
+        0.9052854508443599
+      ],
+      "damage_rate": 0.11428571428571428,
+      "damage_ci": [
+        0.04535179333097358,
+        0.25951468646213804
+      ]
+    },
+    {
+      "rule": "strict",
+      "comparison": "B->C",
+      "group": "all",
+      "n": 200,
+      "kept_correct": 160,
+      "broke": 13,
+      "repaired": 4,
+      "kept_wrong": 23,
+      "delta_pp": -4.5,
+      "lower_pp": -8.879503169874384,
+      "upper_pp": -0.3416968347131691,
+      "repair_rate": 0.14814814814814814,
+      "repair_ci": [
+        0.05915927776244331,
+        0.3247868542781298
+      ],
+      "damage_rate": 0.07514450867052024,
+      "damage_ci": [
+        0.04443793154319642,
+        0.12430902982942743
+      ]
+    },
+    {
+      "rule": "relaxed",
+      "comparison": "A->B",
+      "group": "all",
+      "n": 200,
+      "kept_correct": 31,
+      "broke": 4,
+      "repaired": 143,
+      "kept_wrong": 22,
+      "delta_pp": 69.5,
+      "lower_pp": 61.558580384552094,
+      "upper_pp": 75.60146664356482,
+      "repair_rate": 0.8666666666666667,
+      "repair_ci": [
+        0.8063753035183641,
+        0.9102733255869988
+      ],
+      "damage_rate": 0.11428571428571428,
+      "damage_ci": [
+        0.04535179333097358,
+        0.25951468646213804
+      ]
+    },
+    {
+      "rule": "relaxed",
+      "comparison": "B->C",
+      "group": "all",
+      "n": 200,
+      "kept_correct": 170,
+      "broke": 4,
+      "repaired": 4,
+      "kept_wrong": 22,
+      "delta_pp": 0.0,
+      "lower_pp": -3.2288044462929233,
+      "upper_pp": 3.2288044462929233,
+      "repair_rate": 0.15384615384615385,
+      "repair_ci": [
+        0.061500337235783575,
+        0.33531199328213473
+      ],
+      "damage_rate": 0.022988505747126436,
+      "damage_ci": [
+        0.008975250976013212,
+        0.05760910398383386
+      ]
+    }
+  ],
+  "sampled_case_ids": {
+    "repaired": [
+      "test-1239",
+      "test-958",
+      "test-1310",
+      "test-1110"
+    ],
+    "broke": [
+      "test-1123",
+      "test-252",
+      "test-729",
+      "test-116",
+      "test-1097",
+      "test-557",
+      "test-964",
+      "test-1065",
+      "test-410",
+      "test-1074"
+    ]
+  },
+  "a_one_line_as_requested": 200,
+  "a_visible_steps": 0,
+  "generation_batch_seconds": 163.56407056050375
+}

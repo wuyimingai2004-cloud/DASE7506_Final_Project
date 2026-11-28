@@ -1,0 +1,58 @@
+{
+  "gsm8k719": {
+    "broad": {
+      "n": 719,
+      "before": 631,
+      "after": 632,
+      "repairs": 3,
+      "damage": 2,
+      "extra_completions": 33,
+      "extra_output_tokens": 9253,
+      "interval_pp": [
+        -0.6329422939095375,
+        0.9227169754800442
+      ]
+    },
+    "deadlock": {
+      "n": 719,
+      "before": 631,
+      "after": 634,
+      "repairs": 3,
+      "damage": 0,
+      "extra_completions": 13,
+      "extra_output_tokens": 4048,
+      "interval_pp": [
+        -0.2383603461486021,
+        1.113902177526815
+      ]
+    }
+  },
+  "svamp1000": {
+    "broad": {
+      "n": 1000,
+      "before": 946,
+      "after": 944,
+      "repairs": 2,
+      "damage": 4,
+      "extra_completions": 32,
+      "extra_output_tokens": 6409,
+      "interval_pp": [
+        -0.8318867407801813,
+        0.4067346725746586
+      ]
+    },
+    "deadlock": {
+      "n": 1000,
+      "before": 946,
+      "after": 947,
+      "repairs": 2,
+      "damage": 1,
+      "extra_completions": 20,
+      "extra_output_tokens": 3611,
+      "interval_pp": [
+        -0.4115848751475612,
+        0.6271591253478127
+      ]
+    }
+  }
+}

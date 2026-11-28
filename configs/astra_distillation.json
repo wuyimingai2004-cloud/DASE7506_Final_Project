@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-astra",
+  "effort": "medium",
+  "seed": 7527,
+  "batch": 12,
+  "prompt": "Solve each independent math word problem from its wording. Write a concise teaching solution for a student: identify the requested quantity and show the essential numerical steps with units in clear English. Use a few short sentences as needed. No tools or reference answers. If the wording is inconsistent, answer the literal question using the most reasonable interpretation. Return a JSON object with exactly one solutions array in input order. Each entry has three string fields: id, work (your concise worked solution), answer (a number only, e.g. 125, 1.5 or 3/4). No Markdown fence. Problems:\n",
+  "teacher_counts": [
+    483,
+    96,
+    96
+  ],
+  "controls": "Exact same train IDs for both students: use earlier Qwen targets on intersection of Astra numerical successes. Retrain matched control whenever this intersection is smaller than 483.",
+  "primary": "Qwen student on all 384 held GSM8K. SVAMP 1000 historical secondary. Teacher comparisons on fixed 96 per set, not full-set estimates.",
+  "retries": "Retry transport, schema or tool-use failures only. Never retry an incorrect number. No reference or feedback to teacher.",
+  "config": "Same student base, prompt, seed, optimizer, rank, epochs and max output as previous study. One run."
+}

@@ -1,0 +1,60 @@
+{
+  "held": {
+    "n": 96,
+    "scores": {
+      "astra": 94,
+      "teacher": 93,
+      "base": 92,
+      "distilled": 92
+    },
+    "paired": {
+      "n": 96,
+      "kept_correct": 91,
+      "broke": 2,
+      "repaired": 3,
+      "kept_wrong": 0,
+      "delta_pp": 1.0416666666666665,
+      "lower_pp": -4.597694419168981,
+      "upper_pp": 6.9413206099033635,
+      "repair_rate": 1.0,
+      "repair_ci": [
+        0.4385029682449546,
+        1
+      ],
+      "damage_rate": 0.021505376344086023,
+      "damage_ci": [
+        0.0059174998084049815,
+        0.07505462634691143
+      ]
+    }
+  },
+  "svamp": {
+    "n": 96,
+    "scores": {
+      "astra": 95,
+      "teacher": 93,
+      "base": 91,
+      "distilled": 90
+    },
+    "paired": {
+      "n": 96,
+      "kept_correct": 92,
+      "broke": 1,
+      "repaired": 3,
+      "kept_wrong": 0,
+      "delta_pp": 2.083333333333333,
+      "lower_pp": -3.012772061090927,
+      "upper_pp": 7.827169306568385,
+      "repair_rate": 1.0,
+      "repair_ci": [
+        0.4385029682449546,
+        1
+      ],
+      "damage_rate": 0.010752688172043012,
+      "damage_ci": [
+        0.001900642028655558,
+        0.058419172354870215
+      ]
+    }
+  }
+}

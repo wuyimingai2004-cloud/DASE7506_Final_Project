@@ -1,0 +1,14 @@
+{
+  "arm": "detailed",
+  "examples": 467,
+  "steps": 60,
+  "supervised_tokens": 191550,
+  "total_tokens": 288562,
+  "fit_seconds": 148.93893748382106,
+  "trainable": 3686400,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "peak_gib": 6.1263813972473145,
+  "torch": "2.11.0+cu130",
+  "transformers": "5.10.4",
+  "peft": "0.18.1"
+}

@@ -1,0 +1,33 @@
+{
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "microbatch": 1,
+    "accumulation": 16,
+    "max_length": 3072,
+    "warmup_fraction": 0.1,
+    "seed": 7526,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "device": "single GPU",
+    "precision": "bfloat16"
+  },
+  "arms": [
+    "short",
+    "detailed",
+    "deepseek"
+  ],
+  "budgets": [
+    512,
+    1536
+  ],
+  "cohort": "matched467",
+  "train_context_limit": 3072,
+  "num_questions": 467,
+  "controls_sha256": "3ee8b1952640b8673170cac6fa50a5d44980511b8573d661d941137d6b7da3d2",
+  "selection": "All answers in this cohort, numerical accuracy never used for further filtering."
+}

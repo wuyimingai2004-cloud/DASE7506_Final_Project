@@ -1,0 +1,32 @@
+{
+  "stages": [
+    "svamp",
+    "gsm_test",
+    "fresh"
+  ],
+  "fresh_seed": 7512,
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "system": "You are a helpful assistant.",
+  "prompts": {
+    "B": "Solve the problem and show your calculation steps briefly. End with one line in the form “Final answer: <number>”.",
+    "C": "Review your previous solution against the question and check the calculations. Keep the answer if it is correct, or revise it if you find an error. Briefly explain your check. End with one line in the form “Final answer: <number>”.",
+    "R": "Solve the word problem from scratch. Define the requested quantity and its units. Use equations or work backwards to compute it. Check that the result satisfies the original quantities. Show only the essential arithmetic. Put the answer on a separate last line, using digits with no units or trailing punctuation:\nFinal answer: <number>",
+    "V": "Solve the following problem yourself. Track each quantity and its units. Check which quantity is being asked for, and verify your answer by substituting it back or doing the arithmetic in a second way. Keep your working brief. End with one line in the form “Final answer: <number>”."
+  },
+  "referee_system": "You are a careful arithmetic word-problem referee.",
+  "referee_prompt": "Compare the two proposed solutions with the ORIGINAL QUESTION. The two proposals have equal status. Locate the earliest difference in the meaning of a quantity, relationship, unit, or arithmetic step that changes the result. Ignore differences in notation or ordering of equivalent steps. Quote a short exact passage from the question that bears on the disputed interpretation. Check that step independently using the quantities in the question, then check which proposal answers what was asked. If the question and your check do not support exactly one proposal, choose UNSURE. Use four lines:\nDifference: <state the conflicting claims at the earliest material step>\nQuote: <copy exact words from the original question>\nCheck: <show a concrete calculation or substitution for that step>\nChoice: A, B, or UNSURE\nFor the last line write only Choice: followed by one of A, B, UNSURE.",
+  "primary": "All eligible pairs: change in final numeric accuracy vs saved deadlock (947/634) method; fresh 512 for independent project-level evaluation.",
+  "secondary": "Same referee limited to absolute vote-count margin <=1; assessed separately, with actual logical token totals.",
+  "pair": "Incumbent vs strongest different readable number among actually consumed replies; deterministic chronological tiebreak; representative is first member. Mask order by hash of ID.",
+  "rule": "Exact supporting quote and nonempty difference/check required. Keep incumbent on missing or inconclusive verdict. Never introduce a new numerical answer.",
+  "settings": {
+    "greedy_temperature": 0,
+    "base_max_tokens": 512,
+    "referee_max_tokens": 288,
+    "top_p": 0.95,
+    "sample_temperature": 0.7,
+    "sample_seed": "7512 + train row index",
+    "fresh_samples": 3
+  },
+  "stop": "No prompt updates after freeze. All three stages reported, including any regressions."
+}
