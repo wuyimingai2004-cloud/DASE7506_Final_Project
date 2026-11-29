@@ -35,8 +35,6 @@ The 384-question GSM8K holdout comes from the official **training** split, after
 
 [GPU setup, data preparation, training and inference commands](docs/reproduction.md) include the pinned dataset revisions and SHA-256 verification. The public R1 trace corpus and base weights are fetched from their original releases. The selected project-generated Qwen and Astra demonstrations are bundled so that rebuilding the training targets requires no new paid teacher calls.
 
-To render Figures 2–4 from the paper's plotting specification, install `requirements/figures.txt` and run `python3 scripts/generate_figures.py`. The plotted values are the publication snapshot. The replay commands above independently calculate the main figures' table values. The editable [Figure 1 SVG](figures/system-overview.svg) embeds Inter under the [SIL Open Font License](figures/Inter-LICENSE.txt). To export Figure 1 as well, set `CHROME_BIN` to a Chromium executable and pass `--overview`.
-
 ## Record definitions
 
 `item_id` is the join key. An empty final numerical prediction counts as incorrect. `output_tokens` is the sum over the completions a strategy consumes, including rejected candidates. The timing file distinguishes two passes of 96 items from eight blocks of 12. Compare methods within the same schedule. The archived training records also report fit time, number of steps, supervised tokens, and GPU memory.
