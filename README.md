@@ -17,6 +17,8 @@ python3 scripts/replay_tables.py
 
 For a fresh GPU run, the [reproduction guide](docs/reproduction.md) gives the environment setup, pinned model and dataset downloads, and training and inference commands.
 
+The [trained LoRA adapters](https://github.com/wuyimingai2004-cloud/DASE7506_Final_Project/releases/tag/lora-adapters-v1.0) are available by experiment, with checksums and a PEFT loading example.
+
 ## Repository layout
 
 - [Verification and voting](src/gsm8k_review/verification) and [LoRA distillation](src/gsm8k_review/distillation)
