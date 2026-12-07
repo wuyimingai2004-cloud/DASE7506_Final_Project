@@ -1,6 +1,6 @@
 # When Is Extra Reasoning Worth Its Cost?
 
-Wu Yiming and Wu Yuheng · DASE7506 Advanced Machine Learning Methods · The University of Hong Kong
+Wu Yiming, Wu Yuheng, and Wang Zheng · DASE7506 Advanced Machine Learning Methods · The University of Hong Kong
 
 We compare two ways to improve Qwen2.5-3B-Instruct on math word problems: sampling extra answers when two solutions disagree, and distilling teacher solutions into a model that answers in one pass. [Read the paper (PDF)](paper.pdf)
 
